@@ -42,6 +42,6 @@ Modern layout with color-coded visuals for easy interpretation of data trends.
 8.Fully Automated with Excel Tools:
 Built using Pivot Tables, Slicers, and Charts — no external plugins required.
 
-### 6.	Screenshots / Demos
+### 5.	Screenshots / Demos
 Show what the dashboard looks like. - ![Alt text](https://github.com/username/repo/assets/image.png)
-Example: ![Dashboard Preview](https://github.com/the-mansi-goel/Ski-dashboard/blob/main/Snapshot%20of%20the%20Dahbaord.png)
+Example: ![Dashboard Preview](https://github.com/naman205dubey-byte/business-analysis-excel/blob/main/Screenshot%202025-11-06%20190224.png)
